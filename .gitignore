@@ -1,0 +1,8 @@
+node_modules/
+.env
+data.json
+data.tmp
+data.v1.backup.json
+images/
+assets/
+preview/
